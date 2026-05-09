@@ -1,0 +1,9 @@
+llama-index
+transformers
+torch
+sentence-transformers
+pandas
+numpy
+scikit-learn
+tqdm
+rich
